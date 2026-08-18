@@ -1,0 +1,119 @@
+/* ==========================================
+   ESTILOS PARA LA SECCIÓN DE SEDES
+   ========================================== */
+
+.seccion-sedes {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+    font-family: inherit; /* Hereda la fuente de tu sitio */
+}
+
+/* Título de la sección */
+.seccion-sedes h3 {
+    font-size: 36px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff; /* Asumiendo fondo oscuro, cámbialo a #000 si tu fondo es claro */
+    margin-bottom: 10px;
+}
+
+/* Subtítulo / Bajada */
+.bajada-sedes {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+/* Cuadrícula (Grid) para organizar las tarjetas de lado a lado */
+.grid-sedes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Estilo individual de cada tarjeta de sede */
+.tarjeta-sede {
+    background-color: #111; /* Fondo oscuro elegante */
+    border: 1px solid #222;
+    border-radius: 4px;
+    padding: 35px 25px;
+    text-align: left;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Efecto hover al pasar el mouse por encima de la tarjeta */
+.tarjeta-sede:hover {
+    transform: translateY(-5px);
+    border-color: #fff; /* Se ilumina el borde */
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+}
+
+/* Título de la sede */
+.tarjeta-sede h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Dirección */
+.direccion-sede {
+    font-size: 15px;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+/* Horario */
+.horario-sede {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+/* Botón de Google Maps */
+.btn-mapa {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 2px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn-mapa:hover {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #fff;
+}
+.bajada-sedes {
+    color: #000;
+    font-size: 40px;
+    font-weight: bold;
+}
+/* Responsive para celulares */
+@media (max-width: 768px) {
+    .seccion-sedes h3 {
+        font-size: 28px;
+    }
+    .tarjeta-sede {
+        padding: 25px 20px;
+    }
+}
+
+

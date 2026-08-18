@@ -1,0 +1,157 @@
+/* ==========================================
+   SECCIÓN MEMBRESÍAS / PLANES
+   ========================================== */
+
+.seccion-membresias {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: inherit;
+  text-align: center;
+}
+
+.encabezado-membresias h2 {
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.encabezado-membresias p {
+  font-size: 16px;
+  color: #777777;
+  margin-bottom: 50px;
+}
+
+.contenedor-tarjetas-membresia {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.tarjeta-membresia {
+  background-color: #ffffff;
+  border: 1px solid #e2e2e2;
+  flex: 1;
+  min-width: 280px;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.contenido-membresia {
+  padding: 40px 30px;
+}
+
+/* Plan Destacado (Negro) */
+.tarjeta-membresia.destacada {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+}
+
+.badge-popular {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  padding: 4px 8px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.nombre-plan {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+}
+
+.precio-plan {
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.precio-plan span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #888888;
+}
+
+.tarjeta-membresia.destacada .precio-plan span {
+  color: #aaaaaa;
+}
+
+/* Lista de beneficios */
+.lista-beneficios {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-beneficios li {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 16px;
+  position: relative;
+  padding-left: 18px;
+}
+
+.tarjeta-membresia.destacada .lista-beneficios li {
+  color: #dddddd;
+}
+
+.lista-beneficios li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #888888;
+  font-weight: bold;
+}
+
+.tarjeta-membresia.destacada .lista-beneficios li::before {
+  color: #ffffff;
+}
+
+/* Botones */
+.btn-membresia {
+  width: 100%;
+  padding: 16px;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-membresia:hover {
+  background-color: #222222;
+}
+
+.btn-membresia.btn-destacado {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  margin: 0 30px 30px 30px;
+  width: calc(100% - 60px);
+}
+
+.btn-membresia.btn-destacado:hover {
+  background-color: #ffffff;
+  color: #000000;
+}

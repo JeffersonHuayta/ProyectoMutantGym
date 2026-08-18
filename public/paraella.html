@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUTANT GYM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="autenticacion.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <P>ENVIO GRATUITO PARA ENVIOS MAYORES DE S/200</P>
+        </div>
+
+        <div class="main-header">
+
+            <div class="header-left" >
+                <span class="txt-preguntas">¿PREGUNTAS?</span>
+                <a href="" class="enlace-telefono">+51 945617390</a>
+            </div>
+
+            <div class="header-center">
+                <a href="index.html" class="logo">MUTANT</a>
+            </div>
+
+            <div class="header-right">
+                <div class="contenedor-btn-login">
+                    <a href="#" id="icono-usuario-header" class="header-icono">
+                        <span class="material-symbols-outlined">account_circle</span>
+                    </a>
+                    
+                    <!-- Menú desplegable cuando ya está logueado -->
+                    <div id="menu-desplegable-login" class="menu-desplegable">
+                        <a href="#" id="opcion-perfil-login">Mi Perfil</a>
+                        <a href="#" id="opcion-cerrar-sesion-login">Cerrar Sesión</a>
+                    </div>
+                </div>
+                <a href="#" class="header-iconos" onclick="alternarCarrito(); return false;" aria-label="Abrir carrito">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                    <span id="contador-carrito" class="contador-carrito">0</span>
+                </a>
+                <a href="" class="header-iconos"><span class="material-symbols-outlined">search</span></a>
+            </div>
+        </div>
+
+    <nav class="navegacion-header">
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            
+            
+            <li class="elemento-menu-desplegable">
+                <a href="#">PARA ÉL ▼</a>
+                <ul class="sub-menu">
+                    <li><a href="poleras.html">Poleras</a></li>
+                    <li><a href="camisas.html">Camisas</a></li>
+                    <li><a href="parael.html">Todos los productos</a></li>
+                </ul>
+            </li> 
+
+            <li class="elemento-menu-desplegable">
+                <a href="#">PARA ELLA ▼</a>
+                <ul class="sub-menu">
+                    <li><a href="tops.html">Tops</a></li>
+                    <li><a href="joggers.html">Joggers</a></li>
+                    <li><a href="paraella.html">Todos los productos</a></li>
+                </ul>
+            </li> 
+            
+            <li><a href="membresias.html">MEMBRESIAS GYM</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li><a href="contactanos.html">CONTACTANOS</a></li>
+        </ul>
+    </nav>
+        
+    </header>
+<!-- FIN DE HEADER -->
+
+
+
+
+
+<!-- Ícono en el Header para abrir el carrito -->
+
+
+<!-- PANEL CARRITO  -->
+<div class="panel-carrito" id="panelCarrito">
+  <div class="carrito-cabecera">
+    <h2>CARRITO</h2>
+    <button class="boton-cerrar" onclick="alternarCarrito()">✕</button>
+  </div>
+
+  <div class="carrito-items" id="listaCarritoItems">
+    <p class="carrito-vacio">Tu carrito está vacío</p>
+  </div>
+
+  <div class="carrito-pie">
+    <button class="boton-checkout-protegido">
+      Checkout Protegido | $<span id="total-precio">0.00</span>
+    </button>
+  </div>
+</div>
+
+<!-- Fondo oscuro detrás del panel -->
+<div class="fondo-oscuro" id="fondoOscuro" onclick="alternarCarrito()"></div>
+<!-- FIN DE PANEL CARRITO -->   
+    
+<!-- PANEL LOGIN Y REGISTRO -->
+
+<div id="panel-auth" class="fondo-panel">
+    <div class="caja-panel">
+        <button class="boton-cerrar" id="cerrarPanel">&times;</button>
+        
+        <div class="cabecera-panel">
+            <span class="marca-panel">MUTANT GYM</span>
+            <h2 id="titulo">CREAR CUENTA</h2>
+            <p id="subtitulo">Únete a miles de atletas MUTANT. Es gratis.</p>
+        </div>
+
+        <!-- FORMULARIO DE LOGIN / REGISTRO -->
+        <form id="formulario-auth">
+            <!-- Campo Nombre -->
+            <div class="campo" id="div-nombre">
+                <label>NOMBRE COMPLETO</label>
+                <input type="text" id="input-nombre" placeholder="Tu nombre completo">
+            </div>
+
+            <!-- Campo Correo -->
+            <div class="campo">
+                <label>CORREO ELECTRÓNICO</label>
+                <input type="email" id="input-correo" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <!-- Campo Contraseña -->
+            <div class="campo">
+                <label>CONTRASEÑA</label>
+                <div class="grupo-input-password">
+                    <input type="password" id="input-pass" placeholder="Mínimo 6 caracteres" required>
+                    <span class="material-symbols-outlined icono-ojo" id="toggle-pass">visibility</span>
+                </div>
+            </div>
+
+            <!-- Campo Confirmar Contraseña (Solo en Registro) -->
+            <div class="campo" id="div-confirmar">
+                <label>CONFIRMAR CONTRASEÑA</label>
+                <div class="grupo-input-password">
+                    <input type="password" id="input-confirmar" placeholder="Repite tu contraseña">
+                    <span class="material-symbols-outlined icono-ojo" id="toggle-confirmar">visibility</span>
+                </div>
+            </div>
+
+            <!-- Checkbox Términos (Solo en Registro) -->
+            <div class="campo-check" id="div-terminos">
+                <label class="label-check">
+                    <input type="checkbox" id="input-terminos" required>
+                    Acepto los <a href="#" target="_blank">Términos de uso</a> y la <a href="#" target="_blank">Política de privacidad</a>
+                </label>
+            </div>
+
+            <button type="submit" class="boton-enviar" id="btn-submit">REGISTRARSE</button>
+        </form>
+
+        <!-- VISTA DE ÉXITO DE REGISTRO (Se muestra dinámicamente al registrarse con éxito) -->
+        <div id="vista-exito-registro" class="contenedor-exito-registro" style="display: none;">
+            <div class="icono-check-circulo">
+                <span class="material-symbols-outlined">done</span>
+            </div>
+            
+            <h3 class="titulo-exito-registro">¡REGISTRO EXITOSO!</h3>
+            <p class="subtitulo-exito-registro">Tu cuenta ha sido creada correctamente en MUTANT GYM.</p>
+            
+            <a href="#" class="enlace-volver-login" id="btn-ir-login">Iniciar sesión ahora</a>
+        </div>
+
+        <!-- PIE DEL PANEL -->
+        <div class="pie-panel" id="pie-panel-auth">
+            <p id="texto-alternar">¿Ya tienes cuenta? <span id="link-alternar">Inicia sesión</span></p>
+        </div>
+
+        <div id="mensaje-error" class="mensaje-error"></div>
+    </div>
+</div>
+<!-- FIN PANEL LOGIN/REGISTRO -->
+
+  <!-- PRODUCTOS -->
+    <div class="cuadricula-productos" data-genero="femenino"></div>
+    <!-- JavaScript llenará esto automáticamente -->
+    </div>
+<!-- FIN DE PRODUCTOS -->
+
+
+
+    <!-- FOOTER -->
+     <footer class="pie-pagina">
+  <div class="contenedor-footer">
+    
+    <!-- Columna 1: Marca e info -->
+    <div class="columna-footer">
+      <h2 class="logo-footer">MUTANT</h2>
+      <p class="texto-footer">Ropa de entrenamiento de alto rendimiento diseñada para superar tus límites.</p>      <p class="contacto-footer">¿Preguntas? +51 945617390</p>
+    </div>
+
+    <!-- Columna 2: Navegación -->
+    <div class="columna-footer">
+      <h3>EXPLORAR</h3>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="tops.html">Tops Mujeres</a></li>
+        <li><a href="joggers.html">Joggers Mujeres</a></li>
+        <li><a href="camisas.html">Camisas Hombre</a></li>
+        <li><a href="poleras.html">Poleras Hombre</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="membresias.html">Membresias Gym</a></li>
+      </ul>
+    </div>
+
+    <!-- Columna 3: Ayuda -->
+    <div class="columna-footer">
+      <h3>AYUDA</h3>
+      <ul>
+        <li><a href="#">Envíos y Entregas</a></li>
+        <li><a href="#">Cambios y Devoluciones</a></li>
+        <li><a href="#">Guía de Tallas</a></li>
+        <li><a href="#">Términos y Condiciones</a></li>
+      </ul>
+    </div>
+
+    <!-- Columna 4: Newsletter -->
+    <div class="columna-footer">
+      <h3>ÚNETE AL CLUB</h3>
+      <p class="texto-footer">Recibe ofertas exclusivas y lanzamientos antes que nadie.</p>
+      <form class="form-newsletter" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <button type="submit">UNIRSE</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Barra inferior de copyright -->
+  <div class="barra-copyright">
+    <p>&copy; 2026 MUTANT. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<!-- FIN DE FOOTER -->
+    <script src="login.js"></script>
+    <script src="productos.js"></script>
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+PASOS PARA LEVANTAR EL SERVIDOR 
+ABRIR CMD  o vs code y PONER NPM INSTALL
+LEVANTAR SERVIDOR CON NPM START
+----------------------------------
+EL PROYECTO ESTA CONECTADO A LA BASE DE DATOS, DONDE TENGO CREADA LAS TABLAS PRINCIPALES, USUARIOS, PRODUCTOS, MENSAJES
+FUNCIONALIDADES AÑADIDAS
+En las secciones de para el y para ella, con sus categorias de camisas,poleras,etc se encuentran los productos
+generados por el archivo productos.js filtrados por categorias, el codigo es reutilizable y sirve para ir aumentando mas secciones
+
+Registro y Login: Ya está operativo el panel flotante para registrarse y loguearse. 
+Al iniciar sesión, la sesión se queda guardada y el icono del header cambia para desplegar un menú interactivo con las 
+opciones de perfil y cerrar sesión.
+
+catalogo productos: Pude dejar listo el script que consume el backend para 
+mostrar las tarjetas de productos de forma dinámica, con sus respectivos filtros por categoría, género o atributos
+de la tabla PRODUCTOS.
+
+Carrito de compras funcional: También armé la lógica del carrito, permitiendo que los productos se agreguen 
+y el boton de chekout sume el total a pagar y que el contador del icono se actualice en tiempo real al añadir artículos.
+
+Sección de Contacto contactanos: También dejé funcionando la parte de contacto 
+para procesar y enviar los mensajes de los usuarios.
+
+Lo que quedó pendiente: Por cuestiones de tiempo ya no me alcanzó la hora 
+para terminar las vistas de perfil del cliente, el carrito de compras y la simulación 
+de pedidos/pagos, agregar tambien una interfaz de pagos y relizar pedidos, guia de tallas, terminos y condiciones,
+tambien me falto agregar funcionalidad a la lupa
+
+GRACIAS PROFESOR, ESPERO PORFAVOR ME PUEDA CALIFICAR Y SEA SUFICIENTE PARA CONSEGUIR UNA BUENA NOTA, SE LO AGRADEZCO MUCHO
